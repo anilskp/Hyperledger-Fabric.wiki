@@ -37,3 +37,9 @@ unzip fabric-dev-servers.zip`
 
 `cd ~/fabric-tools
 ./downloadFabric.sh`
+
+_**Starting and stopping Hyperledger Fabric**_
+
+`    cd ~/fabric-tools
+    ./startFabric.sh
+    ./createPeerAdminCard.sh`
