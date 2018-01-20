@@ -16,7 +16,7 @@ _Instasll Yeoman_
 
 `npm install -g yo`
 
-_Install Composer Client _
+_Install Composer Client_
 
 `npm install -g composer-cli`
 
@@ -27,3 +27,4 @@ _Install Composer REST server_
 _Useful utility for generating application assets:_
 
 `npm install -g generator-hyperledger-composer`
+
