@@ -1,0 +1,21 @@
+# Setup the development environment
+
+## On Ubuntu 
+
+`curl -O https://hyperledger.github.io/composer/prereqs-ubuntu.sh`
+
+`chmod u+x prereqs-ubuntu.sh`
+
+_Next run the script - as this briefly uses sudo during its execution, you will be prompted for your password._
+
+
+`./prereqs-ubuntu.sh`
+
+
+_Instasll Yeoman_
+
+`npm install -g yo`
+
+_Install Composer Client _
+
+`npm install -g composer-cli`
