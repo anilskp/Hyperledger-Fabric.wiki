@@ -28,7 +28,7 @@ _Useful utility for generating application assets:_
 
 `npm install -g generator-hyperledger-composer`
 
-_Install Hyperledger Fabric_
+**_Install Hyperledger Fabric_**
 
 `mkdir ~/fabric-tools && cd ~/fabric-tools
 
