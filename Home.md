@@ -34,18 +34,19 @@ _Install Playground_
 
 **_Install Hyperledger Fabric_**
 
-`mkdir ~/fabric-tools && cd ~/fabric-tools
+`mkdir ~/fabric-tools && cd ~/fabric-tools`
 
-curl -O https://raw.githubusercontent.com/hyperledger/composer-tools/master/packages/fabric-dev-servers/fabric-dev-servers.zip
-unzip fabric-dev-servers.zip`
+`curl -O https://raw.githubusercontent.com/hyperledger/composer-tools/master/packages/fabric-dev-servers/fabric-dev-servers.zip`
+`unzip fabric-dev-servers.zip`
 
-`cd ~/fabric-tools
-./downloadFabric.sh`
+`cd ~/fabric-tools`
+
+`./downloadFabric.sh`
 
 _**Starting and stopping Hyperledger Fabric**_
 
 `cd ~/fabric-tools`
 
-    ./startFabric.sh
+`./startFabric.sh`
 
-    ./createPeerAdminCard.sh
+`./createPeerAdminCard.sh`
